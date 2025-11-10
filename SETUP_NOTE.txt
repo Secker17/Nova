@@ -1,0 +1,18 @@
+⚠️ IMPORTANT: Rename .env.example to .env
+
+You have added your Discord token to .env.example
+To use it, you need to rename the file:
+
+Windows Command:
+  rename .env.example .env
+
+Or manually:
+  1. Right-click .env.example
+  2. Select "Rename"
+  3. Change name to: .env
+
+Then run:
+  npm install
+  npm start
+
+The bot will then connect to Discord!

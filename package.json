@@ -1,0 +1,16 @@
+{
+  "name": "nova-discord-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for NOVA Roblox border game group",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["discord", "bot", "roblox", "nova"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1"
+  }
+}
